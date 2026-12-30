@@ -56,8 +56,8 @@ Refer to `reports/task3_kmeans.png` for the elbow (inertia) and silhouette curve
 | Mean Baseline | 22514.08 | 32027.08 | -0.0006 |
 
 ### Final Single-Shot Test Metrics (Selected Tuned Model)
-* **Model selected:** Tuned XGBoost (`RandomizedSearchCV` winner)
-* **ROC-AUC:** `0.6109`
-* **F1:** `0.3556`
-* **Recall:** `0.9143`
-* **Precision:** `0.2207`
+* **Model selected**: Tuned XGBoost (`RandomizedSearchCV` winner)
+* **ROC-AUC**: `0.6109`
+* **F1**: `0.3556`
+* **Recall**: `0.9143`
+* **Precision**: `0.2207`
